@@ -1,1 +1,141 @@
-aW1wb3J0IHsgUmVzZW5kIH0gZnJvbSAncmVzZW5kJwppbXBvcnQgeyBOZXh0UmVzcG9uc2UgfSBmcm9tICduZXh0L3NlcnZlcicKaW1wb3J0IGNyeXB0byBmcm9tICdjcnlwdG8nCgovLyBSZXNlbmQgaXMgY3JlYXRlZCBsYXppbHkgaW5zaWRlIFBPU1QsIHNvIHRoZSBWZXJjZWwgYnVpbGQgZG9lcyBub3QgZmFpbCB3aGVuIFJFU0VORF9BUElfS0VZIGlzIG5vdCBzZXQgeWV0LgpmdW5jdGlvbiBnZXRSZXNlbmQoKSB7CiAgcmV0dXJuIG5ldyBSZXNlbmQocHJvY2Vzcy5lbnYuUkVTRU5EX0FQSV9LRVkgfHwgJ3JlXzEyMycpCn0KCi8vIEhhc2hpbmcgaGVscGVycyBmb3IgTWV0YSBDb252ZXJzaW9ucyBBUEkgKFNIQS0yNTYpCmZ1bmN0aW9uIHNoYTI1Nih0ZXh0KSB7CiAgaWYgKCF0ZXh0KSByZXR1cm4gbnVsbAogIHJldHVybiBjcnlwdG8uY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKHRleHQudHJpbSgpLnRvTG93ZXJDYXNlKCkpLmRpZ2VzdCgnaGV4JykKfQoKZnVuY3Rpb24gaGFzaFBob25lKHBob25lKSB7CiAgaWYgKCFwaG9uZSkgcmV0dXJuIG51bGwKICBjb25zdCBjbGVhblBob25lID0gcGhvbmUudHJpbSgpLnJlcGxhY2UoL1teXGRdL2csICcnKQogIHJldHVybiBjcnlwdG8uY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKGNsZWFuUGhvbmUpLmRpZ2VzdCgnaGV4JykKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIFBPU1QocmVxdWVzdCkgewogIHRyeSB7CiAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVxdWVzdC5qc29uKCkKICAgIGNvbnN0IHsgbmFtZSwgZW1haWwsIHBob25lLCBjb21wYW55LCBtZXNzYWdlLCBzZXJ2aWNlLCBkYXRlLCB0aW1lLCBtZWV0aW5nVHlwZSwgYnVkZ2V0LCBldmVudElkIH0gPSBkYXRhCgogICAgLy8gRm9ybWF0IHRoZSBlbWFpbCBjb250ZW50CiAgICBjb25zdCBodG1sQ29udGVudCA9IGAKICAgICAgPGRpdiBzdHlsZT0iZm9udC1mYW1pbHk6IHNhbnMtc2VyaWY7IHBhZGRpbmc6IDIwcHg7IGNvbG9yOiAjMWEyMzMyOyBsaW5lLWhlaWdodDogMS42OyI+CiAgICAgICAgPGgyIHN0eWxlPSJjb2xvcjogIzVmYzRkNDsiPk5ldyBBcHBvaW50bWVudCBCb29raW5nPC9oMj4KICAgICAgICA8cD5Zb3UgaGF2ZSByZWNlaXZlZCBhIG5ldyBjb25zdWx0YXRpb24gcmVxdWVzdCBmcm9tIHlvdXIgd2Vic2l0ZS48L3A+CiAgICAgICAgCiAgICAgICAgPGRpdiBzdHlsZT0iYmFja2dyb3VuZC1jb2xvcjogI2Y4ZmFmYzsgcGFkZGluZzogMTVweDsgYm9yZGVyLXJhZGl1czogOHB4OyBtYXJnaW46IDIwcHggMDsgYm9yZGVyOiAxcHggc29saWQgI2UyZThmMDsiPgogICAgICAgICAgPGgzIHN0eWxlPSJtYXJnaW4tdG9wOiAwOyBjb2xvcjogIzBkMWIyYTsiPkNsaWVudCBEZXRhaWxzPC9oMz4KICAgICAgICAgIDxwPjxzdHJvbmc+TmFtZTo8L3N0cm9uZz4gJHtuYW1lfTwvcD4KICAgICAgICAgIDxwPjxzdHJvbmc+RW1haWw6PC9zdHJvbmc+ICR7ZW1haWx9PC9wPgogICAgICAgICAgPHA+PHN0cm9uZz5QaG9uZTo8L3N0cm9uZz4gJHtwaG9uZSB8fCAnTm90IHByb3ZpZGVkJ308L3A+CiAgICAgICAgICA8cD48c3Ryb25nPkNvbXBhbnk6PC9zdHJvbmc+ICR7Y29tcGFueSB8fCAnTm90IHByb3ZpZGVkJ308L3A+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgc3R5bGU9ImJhY2tncm91bmQtY29sb3I6ICNmOGZhZmM7IHBhZGRpbmc6IDE1cHg7IGJvcmRlci1yYWRpdXM6IDhweDsgbWFyZ2luOiAyMHB4IDA7IGJvcmRlcjogMXB4IHNvbGlkICNlMmU4ZjA7Ij4KICAgICAgICAgIDxoMyBzdHlsZT0ibWFyZ2luLXRvcDogMDsgY29sb3I6ICMwZDFiMmE7Ij5Qcm9qZWN0IERldGFpbHM8L2gzPgogICAgICAgICAgPHA+PHN0cm9uZz5TZXJ2aWNlIFJlcXVlc3RlZDo8L3N0cm9uZz4gJHtzZXJ2aWNlfTwvcD4KICAgICAgICAgIDxwPjxzdHJvbmc+QnVkZ2V0Ojwvc3Ryb25nPiAke2J1ZGdldCB8fCAnTm90IHByb3ZpZGVkJ308L3A+CiAgICAgICAgICA8cD48c3Ryb25nPk1lc3NhZ2U6PC9zdHJvbmc+PC9wPgogICAgICAgICAgPHAgc3R5bGU9IndoaXRlLXNwYWNlOiBwcmUtd3JhcDsiPiR7bWVzc2FnZSB8fCAnTm8gYWRkaXRpb25hbCBkZXRhaWxzIHByb3ZpZGVkLid9PC9wPgogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IHN0eWxlPSJiYWNrZ3JvdW5kLWNvbG9yOiAjZjhmYWZjOyBwYWRkaW5nOiAxNXB4OyBib3JkZXItcmFkaXVzOiA4cHg7IG1hcmdpbjogMjBweCAwOyBib3JkZXI6IDFweCBzb2xpZCAjZTJlOGYwOyI+CiAgICAgICAgICA8aDMgc3R5bGU9Im1hcmdpbi10b3A6IDA7IGNvbG9yOiAjMGQxYjJhOyI+UmVxdWVzdGVkIFNjaGVkdWxlPC9oMz4KICAgICAgICAgIDxwPjxzdHJvbmc+RGF0ZTo8L3N0cm9uZz4gJHtuZXcgRGF0ZShkYXRlKS50b0xvY2FsZURhdGVTdHJpbmcoKX08L3A+CiAgICAgICAgICA8cD48c3Ryb25nPlRpbWU6PC9zdHJvbmc+ICR7dGltZX08L3A+CiAgICAgICAgICA8cD48c3Ryb25nPk1lZXRpbmcgVHlwZTo8L3N0cm9uZz4gJHttZWV0aW5nVHlwZX08L3A+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgYAoKICAgIGNvbnN0IHJlc2VuZFJlc3BvbnNlID0gYXdhaXQgZ2V0UmVzZW5kKCkuZW1haWxzLnNlbmQoewogICAgICBmcm9tOiAnQnJpeG90ZWMgV2Vic2l0ZSA8b25ib2FyZGluZ0ByZXNlbmQuZGV2PicsIC8vIHJlc2VuZC5kZXYgaXMgdGhlIGRlZmF1bHQgc2FuZGJveCBkb21haW4KICAgICAgdG86IFsnYnJpeG90ZWNAZ21haWwuY29tJ10sIC8vIFNlbnQgdG8gdGhlIHJlcXVlc3RlZCBnbWFpbCBhZGRyZXNzCiAgICAgIHN1YmplY3Q6IGBOZXcgQ29uc3VsdGF0aW9uIFJlcXVlc3QgZnJvbSAke25hbWV9YCwKICAgICAgaHRtbDogaHRtbENvbnRlbnQsCiAgICAgIHJlcGx5X3RvOiBlbWFpbCAvLyBTbyB5b3UgY2FuIHJlcGx5IGRpcmVjdGx5IHRvIHRoZSBjbGllbnQKICAgIH0pCgogICAgaWYgKHJlc2VuZFJlc3BvbnNlLmVycm9yKSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoJ1Jlc2VuZCBFcnJvcjonLCByZXNlbmRSZXNwb25zZS5lcnJvcikKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgZXJyb3I6IHJlc2VuZFJlc3BvbnNlLmVycm9yLm1lc3NhZ2UgfSwgeyBzdGF0dXM6IDQwMCB9KQogICAgfQoKICAgIC8vIFByb2FjdGl2ZWx5IGNhbGwgTWV0YSBDb252ZXJzaW9ucyBBUEkgKENBUEkpCiAgICBjb25zdCBwaXhlbElkID0gcHJvY2Vzcy5lbnYuTkVYVF9QVUJMSUNfTUVUQV9QSVhFTF9JRCB8fCAnMTAyNzkwNzM4NjMzMTUxMScKICAgIGNvbnN0IGFjY2Vzc1Rva2VuID0gcHJvY2Vzcy5lbnYuTUVUQV9HUkFQSF9BQ0NFU1NfVE9LRU4KICAgIGNvbnN0IHRlc3RFdmVudENvZGUgPSBwcm9jZXNzLmVudi5NRVRBX1RFU1RfRVZFTlRfQ09ERQoKICAgIGlmIChhY2Nlc3NUb2tlbikgewogICAgICB0cnkgewogICAgICAgIGNvbnN0IGhhc2hlZEVtYWlsID0gc2hhMjU2KGVtYWlsKQogICAgICAgIGNvbnN0IGhhc2hlZFBob25lID0gaGFzaFBob25lKHBob25lKQoKICAgICAgICBjb25zdCBuYW1lUGFydHMgPSAobmFtZSB8fCAnJykudHJpbSgpLnNwbGl0KC9ccysvKQogICAgICAgIGNvbnN0IGZpcnN0TmFtZSA9IG5hbWVQYXJ0c1swXSB8fCAnJwogICAgICAgIGNvbnN0IGxhc3ROYW1lID0gbmFtZVBhcnRzLnNsaWNlKDEpLmpvaW4oJyAnKSB8fCAnJwogICAgICAgIGNvbnN0IGhhc2hlZEZpcnN0TmFtZSA9IHNoYTI1NihmaXJzdE5hbWUpCiAgICAgICAgY29uc3QgaGFzaGVkTGFzdE5hbWUgPSBzaGEyNTYobGFzdE5hbWUpCgogICAgICAgIGNvbnN0IHVzZXJBZ2VudCA9IHJlcXVlc3QuaGVhZGVycy5nZXQoJ3VzZXItYWdlbnQnKSB8fCAnJwogICAgICAgIGNvbnN0IGlwID0gcmVxdWVzdC5oZWFkZXJzLmdldCgneC1mb3J3YXJkZWQtZm9yJykgfHwgcmVxdWVzdC5oZWFkZXJzLmdldCgneC1yZWFsLWlwJykgfHwgJycKICAgICAgICBjb25zdCBldmVudFNvdXJjZVVybCA9IHJlcXVlc3QuaGVhZGVycy5nZXQoJ3JlZmVyZXInKSB8fCAnaHR0cHM6Ly9icml4b3RlYy5jb20vYXBwb2ludG1lbnQnCgogICAgICAgIGNvbnN0IGNhcGlQYXlsb2FkID0gewogICAgICAgICAgZGF0YTogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgZXZlbnRfbmFtZTogJ0xlYWQnLAogICAgICAgICAgICAgIGV2ZW50X3RpbWU6IE1hdGguZmxvb3IoRGF0ZS5ub3coKSAvIDEwMDApLAogICAgICAgICAgICAgIGV2ZW50X3NvdXJjZV91cmw6IGV2ZW50U291cmNlVXJsLAogICAgICAgICAgICAgIGFjdGlvbl9zb3VyY2U6ICd3ZWJzaXRlJywKICAgICAgICAgICAgICBldmVudF9pZDogZXZlbnRJZCB8fCB1bmRlZmluZWQsCiAgICAgICAgICAgICAgdXNlcl9kYXRhOiB7CiAgICAgICAgICAgICAgICBlbTogaGFzaGVkRW1haWwgPyBbaGFzaGVkRW1haWxdIDogdW5kZWZpbmVkLAogICAgICAgICAgICAgICAgcGg6IGhhc2hlZFBob25lID8gW2hhc2hlZFBob25lXSA6IHVuZGVmaW5lZCwKICAgICAgICAgICAgICAgIGZuOiBoYXNoZWRGaXJzdE5hbWUgPyBbaGFzaGVkRmlyc3ROYW1lXSA6IHVuZGVmaW5lZCwKICAgICAgICAgICAgICAgIGxuOiBoYXNoZWRMYXN0TmFtZSA/IFtoYXNoZWRMYXN0TmFtZV0gOiB1bmRlZmluZWQsCiAgICAgICAgICAgICAgICBjbGllbnRfaXBfYWRkcmVzczogaXAgfHwgdW5kZWZpbmVkLAogICAgICAgICAgICAgICAgY2xpZW50X3VzZXJfYWdlbnQ6IHVzZXJBZ2VudCB8fCB1bmRlZmluZWQsCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICBjdXN0b21fZGF0YTogewogICAgICAgICAgICAgICAgY29udGVudF9uYW1lOiBzZXJ2aWNlIHx8ICdDb25zdWx0YXRpb24nLAogICAgICAgICAgICAgICAgdmFsdWU6IDAuMDAsCiAgICAgICAgICAgICAgICBjdXJyZW5jeTogJ1VTRCcKICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAuLi4odGVzdEV2ZW50Q29kZSA/IHsgdGVzdF9ldmVudF9jb2RlOiB0ZXN0RXZlbnRDb2RlIH0gOiB7fSkKICAgICAgICB9CgogICAgICAgIGNvbnN0IGNhcGlSZXNwb25zZSA9IGF3YWl0IGZldGNoKGBodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MTkuMC8ke3BpeGVsSWR9L2V2ZW50cz9hY2Nlc3NfdG9rZW49JHthY2Nlc3NUb2tlbn1gLCB7CiAgICAgICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoY2FwaVBheWxvYWQpCiAgICAgICAgfSkKCiAgICAgICAgaWYgKCFjYXBpUmVzcG9uc2Uub2spIHsKICAgICAgICAgIGNvbnN0IGNhcGlFcnJvciA9IGF3YWl0IGNhcGlSZXNwb25zZS5qc29uKCkKICAgICAgICAgIGNvbnNvbGUuZXJyb3IoJ01ldGEgQ0FQSSBFcnJvcjonLCBjYXBpRXJyb3IpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgIGNvbnNvbGUubG9nKCdNZXRhIENBUEkgTGVhZCBldmVudCBzZW50IHN1Y2Nlc3NmdWxseS4nKQogICAgICAgIH0KICAgICAgfSBjYXRjaCAoY2FwaUVycikgewogICAgICAgIGNvbnNvbGUuZXJyb3IoJ0Vycm9yIGRpc3BhdGNoaW5nIE1ldGEgQ0FQSSBldmVudDonLCBjYXBpRXJyKQogICAgICB9CiAgICB9IGVsc2UgewogICAgICBjb25zb2xlLndhcm4oJ01ldGEgR3JhcGggYWNjZXNzIHRva2VuIG1pc3Npbmc7IHNlcnZlci1zaWRlIHRyYWNraW5nIHNraXBwZWQuJykKICAgIH0KCiAgICByZXR1cm4gTmV4dFJlc3BvbnNlLmpzb24oeyBzdWNjZXNzOiB0cnVlLCBkYXRhOiByZXNlbmRSZXNwb25zZS5kYXRhIH0pCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoJ1NlcnZlciBFcnJvcjonLCBlcnJvcikKICAgIHJldHVybiBOZXh0UmVzcG9uc2UuanNvbih7IGVycm9yOiAnSW50ZXJuYWwgU2VydmVyIEVycm9yJyB9LCB7IHN0YXR1czogNTAwIH0pCiAgfQp9Cg==
+import { Resend } from 'resend'
+import { NextResponse } from 'next/server'
+import crypto from 'crypto'
+
+// Resend is created lazily inside POST, so the Vercel build does not fail when RESEND_API_KEY is not set yet.
+function getResend() {
+  return new Resend(process.env.RESEND_API_KEY || 're_123')
+}
+
+// Hashing helpers for Meta Conversions API (SHA-256)
+function sha256(text) {
+  if (!text) return null
+  return crypto.createHash('sha256').update(text.trim().toLowerCase()).digest('hex')
+}
+
+function hashPhone(phone) {
+  if (!phone) return null
+  const cleanPhone = phone.trim().replace(/[^\d]/g, '')
+  return crypto.createHash('sha256').update(cleanPhone).digest('hex')
+}
+
+export async function POST(request) {
+  try {
+    const data = await request.json()
+    const { name, email, phone, company, message, service, date, time, meetingType, budget, eventId } = data
+
+    // Format the email content
+    const htmlContent = `
+      <div style="font-family: sans-serif; padding: 20px; color: #1a2332; line-height: 1.6;">
+        <h2 style="color: #5fc4d4;">New Appointment Booking</h2>
+        <p>You have received a new consultation request from your website.</p>
+        
+        <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; margin: 20px 0; border: 1px solid #e2e8f0;">
+          <h3 style="margin-top: 0; color: #0d1b2a;">Client Details</h3>
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Phone:</strong> ${phone || 'Not provided'}</p>
+          <p><strong>Company:</strong> ${company || 'Not provided'}</p>
+        </div>
+
+        <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; margin: 20px 0; border: 1px solid #e2e8f0;">
+          <h3 style="margin-top: 0; color: #0d1b2a;">Project Details</h3>
+          <p><strong>Service Requested:</strong> ${service}</p>
+          <p><strong>Budget:</strong> ${budget || 'Not provided'}</p>
+          <p><strong>Message:</strong></p>
+          <p style="white-space: pre-wrap;">${message || 'No additional details provided.'}</p>
+        </div>
+
+        <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; margin: 20px 0; border: 1px solid #e2e8f0;">
+          <h3 style="margin-top: 0; color: #0d1b2a;">Requested Schedule</h3>
+          <p><strong>Date:</strong> ${new Date(date).toLocaleDateString()}</p>
+          <p><strong>Time:</strong> ${time}</p>
+          <p><strong>Meeting Type:</strong> ${meetingType}</p>
+        </div>
+      </div>
+    `
+
+    const resendResponse = await getResend().emails.send({
+      from: 'Brixotec Website <onboarding@resend.dev>', // resend.dev is the default sandbox domain
+      to: ['brixotec@gmail.com'], // Sent to the requested gmail address
+      subject: `New Consultation Request from ${name}`,
+      html: htmlContent,
+      reply_to: email // So you can reply directly to the client
+    })
+
+    if (resendResponse.error) {
+      console.error('Resend Error:', resendResponse.error)
+      return NextResponse.json({ error: resendResponse.error.message }, { status: 400 })
+    }
+
+    // Proactively call Meta Conversions API (CAPI)
+    const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID || '1027907386331511'
+    const accessToken = process.env.META_GRAPH_ACCESS_TOKEN
+    const testEventCode = process.env.META_TEST_EVENT_CODE
+
+    if (accessToken) {
+      try {
+        const hashedEmail = sha256(email)
+        const hashedPhone = hashPhone(phone)
+
+        const nameParts = (name || '').trim().split(/\s+/)
+        const firstName = nameParts[0] || ''
+        const lastName = nameParts.slice(1).join(' ') || ''
+        const hashedFirstName = sha256(firstName)
+        const hashedLastName = sha256(lastName)
+
+        const userAgent = request.headers.get('user-agent') || ''
+        const ip = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || ''
+        const eventSourceUrl = request.headers.get('referer') || 'https://brixotec.com/appointment'
+
+        const capiPayload = {
+          data: [
+            {
+              event_name: 'Lead',
+              event_time: Math.floor(Date.now() / 1000),
+              event_source_url: eventSourceUrl,
+              action_source: 'website',
+              event_id: eventId || undefined,
+              user_data: {
+                em: hashedEmail ? [hashedEmail] : undefined,
+                ph: hashedPhone ? [hashedPhone] : undefined,
+                fn: hashedFirstName ? [hashedFirstName] : undefined,
+                ln: hashedLastName ? [hashedLastName] : undefined,
+                client_ip_address: ip || undefined,
+                client_user_agent: userAgent || undefined,
+              },
+              custom_data: {
+                content_name: service || 'Consultation',
+                value: 0.00,
+                currency: 'USD'
+              }
+            }
+          ],
+          ...(testEventCode ? { test_event_code: testEventCode } : {})
+        }
+
+        const capiResponse = await fetch(`https://graph.facebook.com/v19.0/${pixelId}/events?access_token=${accessToken}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(capiPayload)
+        })
+
+        if (!capiResponse.ok) {
+          const capiError = await capiResponse.json()
+          console.error('Meta CAPI Error:', capiError)
+        } else {
+          console.log('Meta CAPI Lead event sent successfully.')
+        }
+      } catch (capiErr) {
+        console.error('Error dispatching Meta CAPI event:', capiErr)
+      }
+    } else {
+      console.warn('Meta Graph access token missing; server-side tracking skipped.')
+    }
+
+    return NextResponse.json({ success: true, data: resendResponse.data })
+  } catch (error) {
+    console.error('Server Error:', error)
+    return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 })
+  }
+}
