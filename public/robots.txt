@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://brixotec.com
+
+# Sitemaps
+Sitemap: https://brixotec.com/sitemap.xml
