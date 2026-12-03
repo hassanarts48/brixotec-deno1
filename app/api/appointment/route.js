@@ -139,3 +139,5 @@ export async function POST(request) {
     return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 })
   }
 }
+
+// Trigger redeploy - Vercel latest build
